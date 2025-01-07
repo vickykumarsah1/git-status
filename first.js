@@ -16,6 +16,12 @@ console.log("Hello Ji");
 const c = 20+10;
 console.log(c);
 
+function balancechecker(){
+    // 
+    console.log("UPdate");
+    // 
+}
+
 
 //  code likho
 //  5 member code likh rhe hai
